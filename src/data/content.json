@@ -1,0 +1,1098 @@
+{
+  "id": {
+    "title": "REMAX Indonesia | Peluang Franchise Properti",
+    "description": "Bangun bisnis real estate bersama REMAX Indonesia. Jaringan global, dukungan franchise, pelatihan, teknologi GENIUS, dan peluang untuk bertumbuh.",
+    "nav": [
+      {
+        "text": "Tentang Kami",
+        "href": "#about"
+      },
+      {
+        "text": "Keunggulan",
+        "href": "#advantages"
+      },
+      {
+        "text": "Academy",
+        "href": "#academy"
+      },
+      {
+        "text": "Jaringan",
+        "href": "#network"
+      },
+      {
+        "text": "Komunitas",
+        "href": "#community"
+      },
+      {
+        "text": "Jadi Mitra",
+        "href": "#contact"
+      }
+    ],
+    "sections": {
+      "home": {
+        "heading": "Bangun Bisnis Anda, Didukung Jaringan Global",
+        "label": "REMAX Indonesia · Peluang Franchise",
+        "paragraphs": [
+          "Raih peluang mengembangkan bisnis real estate profesional bersama brand yang diakui secara internasional, pelatihan praktis, teknologi terintegrasi, dan jaringan kolaboratif yang kuat."
+        ],
+        "lines": []
+      },
+      "about": {
+        "heading": "Brand Global. Peluang Lokal.",
+        "label": "01 Siapa Kami",
+        "paragraphs": [
+          "Didirikan di Denver, Colorado, oleh Dave dan Gail Liniger pada 1973, REMAX tumbuh menjadi jaringan real estate internasional yang dibangun di atas profesionalisme, integritas, dan hasil.",
+          "REMAX Indonesia menjadi bagian dari perjalanan itu sejak 2014, mendukung para profesional real estate dan kantor independen di pasar properti residensial, komersial, industri, dan investasi."
+        ],
+        "lines": [
+          "Brand real estate global yang mapan",
+          "Jaringan kolaboratif kantor independen",
+          "Wawasan pasar lokal dengan jangkauan internasional"
+        ]
+      },
+      "advantages": {
+        "heading": "Lebih dari Sekadar Nama. Platform untuk Bertumbuh.",
+        "label": "02 Keunggulan REMAX",
+        "paragraphs": [
+          "Sebagai mitra franchise REMAX, Anda mendapat akses ke ekosistem yang dirancang untuk membantu membangun, menjalankan, dan mengembangkan bisnis real estate Anda.",
+          "Beroperasi dengan identitas real estate yang dikenal dan akses ke jaringan profesional di seluruh dunia.",
+          "Konsultasi pendirian kantor, dukungan rekrutmen, panduan operasional, dan konsultasi bisnis berkelanjutan.",
+          "Pembelajaran terstruktur, pelatihan praktis, mentoring, dan pengembangan profesional untuk setiap peran di kantor.",
+          "Alat terintegrasi untuk manajemen listing, wawasan kinerja, kolaborasi agen, dan event.",
+          "Bangun koneksi profesional dan jelajahi peluang di seluruh jaringan referral REMAX.",
+          "Rayakan pencapaian, terhubung dengan rekan seprofesi, dan ikuti event bisnis serta komunitas REMAX."
+        ],
+        "lines": []
+      },
+      "academy": {
+        "heading": "Belajar. Bertumbuh. Memimpin.",
+        "label": "03 Pelatihan & Pengembangan",
+        "paragraphs": [
+          "Di REMAX, belajar tidak berhenti di onboarding. REMAX Academy mendukung Business Owner, agen properti, dan staf kantor melalui pelatihan sesuai peran dan pengembangan berkelanjutan.",
+          "Dari kepemimpinan dan teknik penjualan hingga administrasi kantor, ekosistem pembelajaran kami membantu tim memperkuat keterampilan di balik bisnis real estate yang sukses.",
+          "Pelatihan kepemimpinan, business review, coaching, dan konsultasi untuk membantu owner mengembangkan tim dan mengelola pertumbuhan.",
+          "FIRE UP, Empowering Training, listing properti, presentasi pembeli, negosiasi, pemasaran, dan pengembangan penjualan praktis.",
+          "Pelatihan administrasi kantor, dokumentasi, alur kerja operasional, dan sistem yang mendukung produktivitas harian."
+        ],
+        "lines": []
+      },
+      "training": {
+        "heading": "Sesi Nyata, Topik Nyata.",
+        "label": "Dari Ruang Training",
+        "paragraphs": [
+          "Sesi terbaru Empowering Training dan Reels Estate Academy dari Instagram @remaxindonesia.",
+          "2 sesi",
+          "15 sesi"
+        ],
+        "lines": []
+      },
+      "network": {
+        "heading": "Kantor Independen. Satu Jaringan yang Kuat.",
+        "label": "04 Kantor Partner",
+        "paragraphs": [
+          "Jaringan yang kuat dibangun oleh orang-orang di dalamnya. Kantor REMAX beroperasi sebagai bisnis mandiri, tetap terhubung melalui standar, pelatihan, teknologi, dan kolaborasi yang sama."
+        ],
+        "lines": []
+      },
+      "genius": {
+        "heading": "Satu Sistem. Bisnis Lebih Cerdas.",
+        "label": "05 Teknologi & Inovasi",
+        "paragraphs": [
+          "GENIUS adalah platform digital terhubung milik REMAX Indonesia yang membantu para profesional real estate mengelola listing, memantau kinerja, berkolaborasi, dan tidak melewatkan peluang."
+        ],
+        "lines": [
+          "Dasbor Kinerja",
+          "Manajemen Listing",
+          "Distribusi Listing",
+          "Internal Request Board",
+          "Smart To-Do List",
+          "Pusat Event & Training"
+        ]
+      },
+      "recognition": {
+        "heading": "Rayakan Sukses. Tumbuh Bersama.",
+        "label": "06 Penghargaan & Event Bisnis",
+        "paragraphs": [
+          "Di REMAX, pengembangan profesional juga terjadi lewat apresiasi, networking, business review, dan pengalaman bersama. Event kami menghubungkan orang, ide, dan pencapaian di seluruh jaringan.",
+          "Mengapresiasi pencapaian dan kontribusi para profesional real estate di paruh pertama tahun.",
+          "Pertemuan seluruh jaringan yang berfokus pada inspirasi, apresiasi, koneksi profesional, dan momentum bersama.",
+          "Forum khusus untuk business review, penyelarasan strategi, perencanaan, dan diskusi kepemimpinan.",
+          "Kesempatan bagi pemimpin kantor dan agen untuk bertukar pengetahuan, mempererat hubungan, dan berkolaborasi."
+        ],
+        "lines": []
+      },
+      "partners": {
+        "heading": "Koneksi Lebih Kuat. Peluang Lebih Besar.",
+        "label": "07 Kemitraan Strategis",
+        "paragraphs": [
+          "Jaringan kami didukung kolaborasi di seluruh ekosistem properti, menyatukan developer, lembaga keuangan, dan platform properti.",
+          "Koneksi dengan developer dan proyek primary untuk memperluas pengetahuan produk dan peluang pemasaran.",
+          "Ekosistem hubungan perbankan yang mendukung percakapan seputar pembiayaan real estate.",
+          "Kanal digital yang membantu meningkatkan visibilitas dan mendukung distribusi listing properti."
+        ],
+        "lines": []
+      },
+      "community": {
+        "heading": "Lebih dari Bisnis. Membuat Perbedaan.",
+        "label": "08 Dampak Komunitas",
+        "paragraphs": [
+          "Kami percaya pertumbuhan yang bermakna mencakup kontribusi positif bagi komunitas di sekitar kita. REMAX Indonesia mengangkat inisiatif yang mendorong kemurahan hati, koneksi, dan tanggung jawab bersama."
+        ],
+        "lines": [
+          "REMAX Home Giving",
+          "Global REMAX Week"
+        ]
+      },
+      "loan": {
+        "heading": "Pembiayaan Rumah yang Lebih Cerdas Dimulai di Sini",
+        "label": "09 Solusi Keuangan Digital",
+        "paragraphs": [
+          "REMAX Loan menghadirkan alat digital yang membantu pengguna memahami perjalanan KPR, mencoba simulasi pembayaran, dan menimbang pertimbangan pembiayaan.",
+          "Ini satu lagi contoh bagaimana pengalaman digital melengkapi ekosistem properti REMAX yang lebih luas."
+        ],
+        "lines": []
+      },
+      "journey": {
+        "heading": "Dari Ambisi ke Hari Pembukaan",
+        "label": "Perjalanan Franchise Anda",
+        "paragraphs": [
+          "Proses onboarding franchise kami membantu calon mitra melangkah dari percakapan awal hingga peluncuran kantor.",
+          "Wawancara awal, presentasi bisnis, aplikasi, dan surat komitmen.",
+          "Surat persetujuan, pembayaran awal, dan persiapan pendirian kantor.",
+          "Perjanjian franchise, pembayaran akhir, dan renovasi kantor.",
+          "Onboarding, pelatihan operasional, persiapan awal, dan grand opening."
+        ],
+        "lines": []
+      },
+      "contact": {
+        "heading": "Mari Bangun Peluang Anda Berikutnya",
+        "label": "Mari Terhubung",
+        "paragraphs": [
+          "Sedang mempertimbangkan bisnis franchise real estate? Ceritakan sedikit rencana Anda, dan terhubunglah dengan tim franchise REMAX Indonesia untuk membahas peluangnya."
+        ],
+        "lines": []
+      }
+    },
+    "heroActions": [
+      {
+        "text": "Jadi Mitra Franchise",
+        "href": "#contact"
+      },
+      {
+        "text": "Lihat Keunggulan REMAX",
+        "href": "#advantages"
+      }
+    ],
+    "stats": [
+      {
+        "label": "Tahun REMAX didirikan",
+        "value": "1973"
+      },
+      {
+        "label": "Negara dan wilayah*",
+        "value": "115+"
+      },
+      {
+        "label": "Agen global",
+        "value": "145K+"
+      },
+      {
+        "label": "REMAX hadir di Indonesia",
+        "value": "2014"
+      }
+    ],
+    "statsNote": "*Angka jaringan global mengikuti materi REMAX Indonesia.",
+    "advantages": [
+      {
+        "title": "Kekuatan Brand Global",
+        "text": "Beroperasi dengan identitas real estate yang dikenal dan akses ke jaringan profesional di seluruh dunia.",
+        "label": "01"
+      },
+      {
+        "title": "Dukungan Pengembangan Bisnis",
+        "text": "Konsultasi pendirian kantor, dukungan rekrutmen, panduan operasional, dan konsultasi bisnis berkelanjutan.",
+        "label": "02"
+      },
+      {
+        "title": "REMAX Academy",
+        "text": "Pembelajaran terstruktur, pelatihan praktis, mentoring, dan pengembangan profesional untuk setiap peran di kantor.",
+        "label": "03"
+      },
+      {
+        "title": "Teknologi GENIUS",
+        "text": "Alat terintegrasi untuk manajemen listing, wawasan kinerja, kolaborasi agen, dan event.",
+        "label": "04"
+      },
+      {
+        "title": "Kolaborasi & Referral",
+        "text": "Bangun koneksi profesional dan jelajahi peluang di seluruh jaringan referral REMAX.",
+        "label": "05"
+      },
+      {
+        "title": "Apresiasi & Komunitas",
+        "text": "Rayakan pencapaian, terhubung dengan rekan seprofesi, dan ikuti event bisnis serta komunitas REMAX.",
+        "label": "06"
+      }
+    ],
+    "audiences": [
+      {
+        "title": "Memimpin dengan Percaya Diri",
+        "text": "Pelatihan kepemimpinan, business review, coaching, dan konsultasi untuk membantu owner mengembangkan tim dan mengelola pertumbuhan.",
+        "label": "Untuk Business Owner"
+      },
+      {
+        "title": "Menjual dengan Keahlian",
+        "text": "FIRE UP, Empowering Training, listing properti, presentasi pembeli, negosiasi, pemasaran, dan pengembangan penjualan praktis.",
+        "label": "Untuk Agen Properti"
+      },
+      {
+        "title": "Beroperasi dengan Unggul",
+        "text": "Pelatihan administrasi kantor, dokumentasi, alur kerja operasional, dan sistem yang mendukung produktivitas harian.",
+        "label": "Untuk Staf Kantor"
+      }
+    ],
+    "awards": [
+      {
+        "title": "Mid Year Award",
+        "text": "Mengapresiasi pencapaian dan kontribusi para profesional real estate di paruh pertama tahun.",
+        "label": "01"
+      },
+      {
+        "title": "REMAX Convention",
+        "text": "Pertemuan seluruh jaringan yang berfokus pada inspirasi, apresiasi, koneksi profesional, dan momentum bersama.",
+        "label": "02"
+      },
+      {
+        "title": "Business Owner Meeting & Raker",
+        "text": "Forum khusus untuk business review, penyelarasan strategi, perencanaan, dan diskusi kepemimpinan.",
+        "label": "03"
+      },
+      {
+        "title": "Regional Meeting",
+        "text": "Kesempatan bagi pemimpin kantor dan agen untuk bertukar pengetahuan, mempererat hubungan, dan berkolaborasi.",
+        "label": "04"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Aplikasi",
+        "text": "Wawancara awal, presentasi bisnis, aplikasi, dan surat komitmen.",
+        "label": "Langkah 1"
+      },
+      {
+        "title": "Pra-Persetujuan",
+        "text": "Surat persetujuan, pembayaran awal, dan persiapan pendirian kantor.",
+        "label": "Langkah 2"
+      },
+      {
+        "title": "Persetujuan",
+        "text": "Perjanjian franchise, pembayaran akhir, dan renovasi kantor.",
+        "label": "Langkah 3"
+      },
+      {
+        "title": "Pembukaan Kantor",
+        "text": "Onboarding, pelatihan operasional, persiapan awal, dan grand opening.",
+        "label": "Langkah 4"
+      }
+    ],
+    "training": [
+      {
+        "title": "Business Owner",
+        "posts": [
+          {
+            "id": "Dc_FIAlhjXo",
+            "title": "Empowering Training: Sales After Service",
+            "text": "Pak Susanto: cara follow-up klien agar closing berulang",
+            "kind": "v",
+            "image": "/assets/ig/Dc_FIAlhjXo.webp"
+          },
+          {
+            "id": "DeeFiEbmnhY",
+            "title": "Kepemimpinan “tanpa sekat”",
+            "text": "Pak Susanto (REMAX GROW): membangun loyalitas tim",
+            "kind": "f",
+            "image": "/assets/ig/DeeFiEbmnhY.webp"
+          }
+        ]
+      },
+      {
+        "title": "Agent / Marketing Associate",
+        "posts": [
+          {
+            "id": "DfRC2V_hATT",
+            "title": "Empowering Training: Marketing Plan",
+            "text": "Bersama Franchise Manager Lamudi",
+            "kind": "f",
+            "image": "/assets/ig/DfRC2V_hATT.webp"
+          },
+          {
+            "id": "De9Wfq1Bq7p",
+            "title": "Reels Estate Academy: No-Filming Content Strategy",
+            "text": "Strategi konten tanpa perlu shooting",
+            "kind": "f",
+            "image": "/assets/ig/De9Wfq1Bq7p.webp"
+          },
+          {
+            "id": "DerC6S7h_ul",
+            "title": "Strategi Leads",
+            "text": "Dari media sosial dan portal properti",
+            "kind": "v",
+            "image": "/assets/ig/DerC6S7h_ul.webp"
+          },
+          {
+            "id": "DebtIsZBIEw",
+            "title": "Reels Estate Academy: Ide Konten",
+            "text": "Dari momen harian jadi ide konten",
+            "kind": "f",
+            "image": "/assets/ig/DebtIsZBIEw.webp"
+          },
+          {
+            "id": "DebagrXBCp2",
+            "title": "Empowering Training: Dokumen Perjanjian Kerja Sama",
+            "text": "Memahami dokumen kerja sama",
+            "kind": "f",
+            "image": "/assets/ig/DebagrXBCp2.webp"
+          },
+          {
+            "id": "Dd0-o9WB-qD",
+            "title": "Reels Estate Academy: Framework SBR",
+            "text": "Struktur video properti",
+            "kind": "f",
+            "image": "/assets/ig/Dd0-o9WB-qD.webp"
+          },
+          {
+            "id": "DdjBKdiB_6_",
+            "title": "Reels Estate Academy: Properti Primary",
+            "text": "Trik jualan properti primary",
+            "kind": "v",
+            "image": "/assets/ig/DdjBKdiB_6_.webp"
+          },
+          {
+            "id": "DdTVIx-hp4_",
+            "title": "Reels Estate Academy: 1 Listing, 4 Konten",
+            "text": "Satu listing jadi empat konten",
+            "kind": "f",
+            "image": "/assets/ig/DdTVIx-hp4_.webp"
+          },
+          {
+            "id": "DcvawbWhcY8",
+            "title": "Trik 3 Detik Pertama",
+            "text": "Membuat awal konten menarik perhatian",
+            "kind": "v",
+            "image": "/assets/ig/DcvawbWhcY8.webp"
+          },
+          {
+            "id": "Dca0ZqQBS5p",
+            "title": "Empowering Training: Threads for Smart Agents",
+            "text": "Threads untuk agen",
+            "kind": "f",
+            "image": "/assets/ig/Dca0ZqQBS5p.webp"
+          },
+          {
+            "id": "DbDPBoGh1tF",
+            "title": "Reels Estate Academy: Persona Statement",
+            "text": "Persona statement di media sosial",
+            "kind": "f",
+            "image": "/assets/ig/DbDPBoGh1tF.webp"
+          },
+          {
+            "id": "DautzgVBe1V",
+            "title": "Empowering Training: Legalitas Properti",
+            "text": "Legalitas dan dokumen properti",
+            "kind": "f",
+            "image": "/assets/ig/DautzgVBe1V.webp"
+          },
+          {
+            "id": "DaC3jAShfaQ",
+            "title": "Training Digital Marketing",
+            "text": "Media sosial dan shooting konten",
+            "kind": "v",
+            "image": "/assets/ig/DaC3jAShfaQ.webp"
+          },
+          {
+            "id": "DZ948JWBkTd",
+            "title": "Reels Estate Academy: CapCut Basic",
+            "text": "CapCut untuk video pendek",
+            "kind": "v",
+            "image": "/assets/ig/DZ948JWBkTd.webp"
+          },
+          {
+            "id": "DZsAxD2B-va",
+            "title": "Reels Estate Academy: Carousel Instagram",
+            "text": "Membuat carousel Instagram",
+            "kind": "v",
+            "image": "/assets/ig/DZsAxD2B-va.webp"
+          }
+        ]
+      }
+    ],
+    "partners": [
+      {
+        "title": "Developer & Proyek Primary",
+        "text": "Koneksi dengan developer dan proyek primary untuk memperluas pengetahuan produk dan peluang pemasaran.",
+        "logos": [],
+        "placeholder": "Logo mitra developer menyusul"
+      },
+      {
+        "title": "Perbankan & Lembaga Keuangan",
+        "text": "Ekosistem hubungan perbankan yang mendukung percakapan seputar pembiayaan real estate.",
+        "logos": [
+          {
+            "src": "/assets/partner/bank-jasa-jakarta.png",
+            "alt": "Bank Jasa Jakarta",
+            "href": "https://www.bjj.co.id/produk/produk-pinjaman/kredit-pemilikan-rumah--kpr-/2"
+          },
+          {
+            "src": "/assets/partner/bni.png",
+            "alt": "BNI",
+            "href": "https://www.bni.co.id/id-id/individu/pinjaman/bni-griya"
+          },
+          {
+            "src": "/assets/partner/maybank.png",
+            "alt": "Maybank",
+            "href": "https://www.maybank.co.id/loans/Mortgage"
+          },
+          {
+            "src": "/assets/partner/uob.png",
+            "alt": "UOB",
+            "href": "https://www.uob.co.id/personal/home-loan/index.html"
+          },
+          {
+            "src": "/assets/partner/commonwealth-bank.png",
+            "alt": "COMMONWEALTH BANK",
+            "href": "https://www.commbank.co.id/id/individu/kredit-pemilikan-rumah/kpr"
+          },
+          {
+            "src": "/assets/partner/cimb-niaga.png",
+            "alt": "CIMB NIAGA",
+            "href": ""
+          },
+          {
+            "src": "/assets/partner/bank-ganesha.png",
+            "alt": "BANK GANESHA",
+            "href": "https://www.bankganesha.co.id/index.php/individual/index/1/13/9"
+          },
+          {
+            "src": "/assets/partner/bank-permata.png",
+            "alt": "BANK PERMATA",
+            "href": "https://www.permatabank.com/en/kpr-retail/permatame-kpr"
+          },
+          {
+            "src": "/assets/partner/panin-bank.png",
+            "alt": "PANIN BANK",
+            "href": ""
+          },
+          {
+            "src": "/assets/partner/ocbc-nisp.png",
+            "alt": "OCBC NISP",
+            "href": ""
+          },
+          {
+            "src": "/assets/partner/mnc-bank.png",
+            "alt": "MNC BANK",
+            "href": "https://mncbank.co.id/post/kredit-kepemilikan-properti--kpp-mnc-"
+          },
+          {
+            "src": "/assets/partner/bank-mandiri.png",
+            "alt": "BANK MANDIRI",
+            "href": "https://www.bankmandiri.co.id/kpr"
+          },
+          {
+            "src": "/assets/partner/keb-hana-bank.png",
+            "alt": "KEB HANA BANK",
+            "href": ""
+          },
+          {
+            "src": "/assets/partner/bank-danamon.png",
+            "alt": "BANK DANAMON",
+            "href": "https://www.danamon.co.id/id/Personal/Pinjaman/KPR"
+          },
+          {
+            "src": "/assets/partner/kb-bukopin.png",
+            "alt": "KB BUKOPIN",
+            "href": "https://www.kbbukopin.com/loan/1178"
+          },
+          {
+            "src": "/assets/partner/bank-btn.png",
+            "alt": "BANK BTN",
+            "href": "https://www.btn.co.id/id/Conventional/Product-Links/Produk-BTN/Kredit-Konsumer/Pinjaman-Bangunan/KPR-BTN-Platinum"
+          },
+          {
+            "src": "/assets/partner/bank-bca.png",
+            "alt": "Bank BCA",
+            "href": "https://www.bca.co.id/id/Individu/produk/pinjaman/KPR"
+          }
+        ],
+        "placeholder": ""
+      },
+      {
+        "title": "Partner Portal Properti",
+        "text": "Kanal digital yang membantu meningkatkan visibilitas dan mendukung distribusi listing properti.",
+        "logos": [
+          {
+            "src": "/assets/partner/lamudi.png",
+            "alt": "Lamudi",
+            "href": "https://lamudi.co.id"
+          },
+          {
+            "src": "/assets/partner/rumah123-com.png",
+            "alt": "rumah123.com",
+            "href": "https://rumah123.com"
+          }
+        ],
+        "placeholder": ""
+      }
+    ],
+    "formHtml": "<form class=\"form\" data-mail='{\"s\":\"Pertanyaan Franchise REMAX — \",\"n\":\"Nama\",\"e\":\"Email\",\"p\":\"Telepon / WhatsApp\",\"c\":\"Kota pilihan\",\"b\":\"Latar belakang bisnis\",\"m\":\"Pesan\"}' id=\"interest-form\">\n<h3>Jadi Mitra Franchise</h3>\n<label>Nama Lengkap *<input autocomplete=\"name\" name=\"name\" placeholder=\"Nama lengkap Anda\" required=\"\"/></label>\n<label>Alamat Email *<input autocomplete=\"email\" name=\"email\" placeholder=\"you@example.com\" required=\"\" type=\"email\"/></label>\n<label>Telepon / WhatsApp *<input autocomplete=\"tel\" name=\"phone\" placeholder=\"+62 ...\" required=\"\" type=\"tel\"/></label>\n<label>Kota Pilihan *<input name=\"city\" placeholder=\"Di mana Anda ingin membuka kantor?\" required=\"\"/></label>\n<label>Latar Belakang Bisnis<select name=\"background\"><option value=\"-\">Pilih salah satu</option><option>Profesional real estate</option><option>Pemilik bisnis / pengusaha</option><option>Investor</option><option>Latar belakang lain</option></select></label>\n<label>Pesan<textarea name=\"message\" placeholder=\"Ceritakan sedikit rencana Anda (opsional)\" rows=\"3\"></textarea></label>\n<button class=\"btn\" type=\"submit\">Siapkan Pertanyaan Franchise Saya</button><p class=\"fine\">Formulir ini membuka draf email di aplikasi email Anda.</p>\n</form>",
+    "contactHtml": "<address><b>REMAX Indonesia</b><br/>Equity Tower, Jl. Jenderal Sudirman Kav. 52-53 (SCBD), Jakarta 12190, Indonesia</address><p class=\"biz\"><b>Kontak Peluang Bisnis</b><br/><a href=\"mailto:sherly.leona@remax.co.id\">sherly.leona@remax.co.id</a></p>",
+    "footer": "Jaringan global. Komitmen bersama pada profesionalisme, koneksi, dan pertumbuhan."
+  },
+  "en": {
+    "title": "REMAX Indonesia | Franchise Opportunity",
+    "description": "Build your real estate business with REMAX Indonesia. Discover a global network, franchise support, training, GENIUS technology, and opportunities to grow.",
+    "nav": [
+      {
+        "text": "About Us",
+        "href": "#about"
+      },
+      {
+        "text": "Advantages",
+        "href": "#advantages"
+      },
+      {
+        "text": "Academy",
+        "href": "#academy"
+      },
+      {
+        "text": "Our Network",
+        "href": "#network"
+      },
+      {
+        "text": "Community",
+        "href": "#community"
+      },
+      {
+        "text": "Become a Partner",
+        "href": "#contact"
+      }
+    ],
+    "sections": {
+      "home": {
+        "heading": "Build Your Business, Backed by a Global Network",
+        "label": "REMAX Indonesia · Franchise Opportunity",
+        "paragraphs": [
+          "Unlock the opportunity to grow a professional real estate business with an internationally recognized brand, practical training, integrated technology, and a powerful collaborative network."
+        ],
+        "lines": []
+      },
+      "about": {
+        "heading": "A Global Brand. A Local Opportunity.",
+        "label": "01 Who We Are",
+        "paragraphs": [
+          "Founded in Denver, Colorado, by Dave and Gail Liniger in 1973, REMAX has grown into an international real estate network built around professionalism, integrity, and results.",
+          "REMAX Indonesia has been part of that story since 2014, supporting real estate professionals and independent offices across residential, commercial, industrial, and investment property markets."
+        ],
+        "lines": [
+          "An established global real estate brand",
+          "A collaborative network of independent offices",
+          "Local market insight supported by international reach"
+        ]
+      },
+      "advantages": {
+        "heading": "More Than a Name. A Platform for Growth.",
+        "label": "02 The REMAX Advantage",
+        "paragraphs": [
+          "As a REMAX franchise partner, you gain access to an ecosystem designed to help establish, operate, and develop your real estate business.",
+          "Operate under a recognized real estate identity with access to a worldwide professional network.",
+          "Office setup consultation, recruitment support, operational guidance, and ongoing business consultation.",
+          "Structured learning, practical training, mentoring, and professional development across office roles.",
+          "Integrated tools for listing management, performance insights, agent collaboration, and events.",
+          "Build professional connections and explore opportunities throughout the REMAX referral network.",
+          "Celebrate achievements, connect with peers, and participate in REMAX business and community events."
+        ],
+        "lines": []
+      },
+      "academy": {
+        "heading": "Learn. Grow. Lead.",
+        "label": "03 Training & Development",
+        "paragraphs": [
+          "At REMAX, learning goes beyond onboarding. REMAX Academy supports Business Owners, real estate agents, and office staff through role-specific training and continuous development opportunities.",
+          "From leadership and sales techniques to office administration, our learning ecosystem helps teams strengthen the skills behind a successful real estate business.",
+          "Leadership training, business reviews, coaching, and consultation to help owners develop teams and manage growth.",
+          "FIRE UP, Empowering Training, property listing, buyer presentation, negotiation, marketing, and practical sales development.",
+          "Office administration training, documentation, operational workflows, and systems that support everyday office productivity."
+        ],
+        "lines": []
+      },
+      "training": {
+        "heading": "Real Sessions, Real Topics.",
+        "label": "From the Training Room",
+        "paragraphs": [
+          "Recent Empowering Training and Reels Estate Academy sessions from Instagram @remaxindonesia.",
+          "2 sessions",
+          "15 sessions"
+        ],
+        "lines": []
+      },
+      "network": {
+        "heading": "Independent Offices. One Powerful Network.",
+        "label": "04 Office Partners",
+        "paragraphs": [
+          "A strong network is built by the people behind it. REMAX offices operate as businesses while staying connected through shared standards, training, technology and collaboration."
+        ],
+        "lines": []
+      },
+      "genius": {
+        "heading": "One System, Smarter Business",
+        "label": "05 Technology & Innovation",
+        "paragraphs": [
+          "GENIUS is REMAX Indonesia’s connected digital platform, helping real estate professionals manage listings, monitor performance, collaborate, and stay on top of opportunities."
+        ],
+        "lines": [
+          "Performance Dashboard",
+          "Listing Management",
+          "Listing Distribution",
+          "Internal Request Board",
+          "Smart To-Do List",
+          "Events & Training Hub"
+        ]
+      },
+      "recognition": {
+        "heading": "Celebrate Success, Grow Together",
+        "label": "06 Awards & Business Events",
+        "paragraphs": [
+          "At REMAX, professional development also happens through recognition, networking, business reviews, and shared experiences. Our events connect people, ideas, and achievements across the network.",
+          "Recognizing the achievements and contributions of real estate professionals during the first half of the year.",
+          "A network-wide gathering focused on inspiration, recognition, professional connections, and shared momentum.",
+          "Dedicated forums for business reviews, strategic alignment, planning, and leadership discussion.",
+          "Opportunities for office leaders and agents to exchange knowledge, strengthen relationships, and collaborate."
+        ],
+        "lines": []
+      },
+      "partners": {
+        "heading": "Stronger Connections, Greater Opportunities",
+        "label": "07 Strategic Partnerships",
+        "paragraphs": [
+          "Our network is supported by collaborations across the wider property ecosystem, bringing together developers, financial institutions, and property platforms.",
+          "Connections with property developers and primary projects to expand product knowledge and marketing opportunities.",
+          "An ecosystem of banking relationships that supports conversations around real estate financing.",
+          "Digital channels that help increase visibility and support property listing distribution."
+        ],
+        "lines": []
+      },
+      "community": {
+        "heading": "Beyond Business, Making a Difference",
+        "label": "08 Community Impact",
+        "paragraphs": [
+          "We believe meaningful growth includes making a positive contribution to the communities around us. REMAX Indonesia highlights initiatives that encourage generosity, connection, and shared responsibility."
+        ],
+        "lines": [
+          "REMAX Home Giving",
+          "Global REMAX Week"
+        ]
+      },
+      "loan": {
+        "heading": "Smarter Home Financing Starts Here",
+        "label": "09 Digital Financial Solutions",
+        "paragraphs": [
+          "REMAX Loan introduces digital tools that help users better understand their mortgage journey, explore payment simulations, and evaluate financing considerations.",
+          "It’s another example of how digital experiences can complement the wider REMAX property ecosystem."
+        ],
+        "lines": []
+      },
+      "journey": {
+        "heading": "From Ambition to Opening Day",
+        "label": "Your Franchise Journey",
+        "paragraphs": [
+          "Our franchise onboarding process helps prospective partners move from the initial conversation to launching their office.",
+          "Initial interview, business presentation, application, and letter of commitment.",
+          "Approval letter, initial payment, and office setup preparation.",
+          "Franchise agreement, final payment, and office renovation.",
+          "Onboarding, operational training, startup preparation, and grand opening."
+        ],
+        "lines": []
+      },
+      "contact": {
+        "heading": "Let’s Build Your Next Opportunity",
+        "label": "Let’s Connect",
+        "paragraphs": [
+          "Thinking about starting a real estate franchise? Share a little about your plans, and connect with the REMAX Indonesia franchise team to discuss the opportunity."
+        ],
+        "lines": []
+      }
+    },
+    "heroActions": [
+      {
+        "text": "Become a Franchise Partner",
+        "href": "#contact"
+      },
+      {
+        "text": "Explore the REMAX Advantage",
+        "href": "#advantages"
+      }
+    ],
+    "stats": [
+      {
+        "label": "Year REMAX was founded",
+        "value": "1973"
+      },
+      {
+        "label": "Countries and territories*",
+        "value": "115+"
+      },
+      {
+        "label": "Global agents",
+        "value": "145K+"
+      },
+      {
+        "label": "REMAX entered Indonesia",
+        "value": "2014"
+      }
+    ],
+    "statsNote": "*Global network figures follow REMAX Indonesia’s published materials.",
+    "advantages": [
+      {
+        "title": "Global Brand Power",
+        "text": "Operate under a recognized real estate identity with access to a worldwide professional network.",
+        "label": "01"
+      },
+      {
+        "title": "Business Development Support",
+        "text": "Office setup consultation, recruitment support, operational guidance, and ongoing business consultation.",
+        "label": "02"
+      },
+      {
+        "title": "REMAX Academy",
+        "text": "Structured learning, practical training, mentoring, and professional development across office roles.",
+        "label": "03"
+      },
+      {
+        "title": "GENIUS Technology",
+        "text": "Integrated tools for listing management, performance insights, agent collaboration, and events.",
+        "label": "04"
+      },
+      {
+        "title": "Collaboration & Referrals",
+        "text": "Build professional connections and explore opportunities throughout the REMAX referral network.",
+        "label": "05"
+      },
+      {
+        "title": "Recognition & Community",
+        "text": "Celebrate achievements, connect with peers, and participate in REMAX business and community events.",
+        "label": "06"
+      }
+    ],
+    "audiences": [
+      {
+        "title": "Lead with Confidence",
+        "text": "Leadership training, business reviews, coaching, and consultation to help owners develop teams and manage growth.",
+        "label": "For Business Owners"
+      },
+      {
+        "title": "Sell with Expertise",
+        "text": "FIRE UP, Empowering Training, property listing, buyer presentation, negotiation, marketing, and practical sales development.",
+        "label": "For Real Estate Agents"
+      },
+      {
+        "title": "Operate with Excellence",
+        "text": "Office administration training, documentation, operational workflows, and systems that support everyday office productivity.",
+        "label": "For Office Staff"
+      }
+    ],
+    "awards": [
+      {
+        "title": "Mid Year Award",
+        "text": "Recognizing the achievements and contributions of real estate professionals during the first half of the year.",
+        "label": "01"
+      },
+      {
+        "title": "REMAX Convention",
+        "text": "A network-wide gathering focused on inspiration, recognition, professional connections, and shared momentum.",
+        "label": "02"
+      },
+      {
+        "title": "Business Owner Meeting & Raker",
+        "text": "Dedicated forums for business reviews, strategic alignment, planning, and leadership discussion.",
+        "label": "03"
+      },
+      {
+        "title": "Regional Meeting",
+        "text": "Opportunities for office leaders and agents to exchange knowledge, strengthen relationships, and collaborate.",
+        "label": "04"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Application",
+        "text": "Initial interview, business presentation, application, and letter of commitment.",
+        "label": "Step 1"
+      },
+      {
+        "title": "Pre-Approval",
+        "text": "Approval letter, initial payment, and office setup preparation.",
+        "label": "Step 2"
+      },
+      {
+        "title": "Approval",
+        "text": "Franchise agreement, final payment, and office renovation.",
+        "label": "Step 3"
+      },
+      {
+        "title": "Office Opening",
+        "text": "Onboarding, operational training, startup preparation, and grand opening.",
+        "label": "Step 4"
+      }
+    ],
+    "training": [
+      {
+        "title": "Business Owner",
+        "posts": [
+          {
+            "id": "Dc_FIAlhjXo",
+            "title": "Empowering Training: Sales After Service",
+            "text": "Pak Susanto on following up with clients for repeat closings",
+            "kind": "v",
+            "image": "/assets/ig/Dc_FIAlhjXo.webp"
+          },
+          {
+            "id": "DeeFiEbmnhY",
+            "title": "Kepemimpinan “tanpa sekat”",
+            "text": "“Leadership without barriers”: Pak Susanto (REMAX GROW) on building team loyalty",
+            "kind": "f",
+            "image": "/assets/ig/DeeFiEbmnhY.webp"
+          }
+        ]
+      },
+      {
+        "title": "Agent / Marketing Associate",
+        "posts": [
+          {
+            "id": "DfRC2V_hATT",
+            "title": "Empowering Training: Marketing Plan",
+            "text": "With the Franchise Manager of Lamudi",
+            "kind": "f",
+            "image": "/assets/ig/DfRC2V_hATT.webp"
+          },
+          {
+            "id": "De9Wfq1Bq7p",
+            "title": "Reels Estate Academy: No-Filming Content Strategy",
+            "text": "A content strategy that needs no filming",
+            "kind": "f",
+            "image": "/assets/ig/De9Wfq1Bq7p.webp"
+          },
+          {
+            "id": "DerC6S7h_ul",
+            "title": "Strategi Leads",
+            "text": "Generating leads from social media and property portals",
+            "kind": "v",
+            "image": "/assets/ig/DerC6S7h_ul.webp"
+          },
+          {
+            "id": "DebtIsZBIEw",
+            "title": "Reels Estate Academy: Ide Konten",
+            "text": "Turning daily moments into content ideas",
+            "kind": "f",
+            "image": "/assets/ig/DebtIsZBIEw.webp"
+          },
+          {
+            "id": "DebagrXBCp2",
+            "title": "Empowering Training: Dokumen Perjanjian Kerja Sama",
+            "text": "Understanding cooperation agreement documents",
+            "kind": "f",
+            "image": "/assets/ig/DebagrXBCp2.webp"
+          },
+          {
+            "id": "Dd0-o9WB-qD",
+            "title": "Reels Estate Academy: Framework SBR",
+            "text": "A framework for property videos",
+            "kind": "f",
+            "image": "/assets/ig/Dd0-o9WB-qD.webp"
+          },
+          {
+            "id": "DdjBKdiB_6_",
+            "title": "Reels Estate Academy: Properti Primary",
+            "text": "Tricks for selling primary property",
+            "kind": "v",
+            "image": "/assets/ig/DdjBKdiB_6_.webp"
+          },
+          {
+            "id": "DdTVIx-hp4_",
+            "title": "Reels Estate Academy: 1 Listing, 4 Konten",
+            "text": "One listing, four pieces of content",
+            "kind": "f",
+            "image": "/assets/ig/DdTVIx-hp4_.webp"
+          },
+          {
+            "id": "DcvawbWhcY8",
+            "title": "Trik 3 Detik Pertama",
+            "text": "Making the first three seconds grab attention",
+            "kind": "v",
+            "image": "/assets/ig/DcvawbWhcY8.webp"
+          },
+          {
+            "id": "Dca0ZqQBS5p",
+            "title": "Empowering Training: Threads for Smart Agents",
+            "text": "Threads for smart agents",
+            "kind": "f",
+            "image": "/assets/ig/Dca0ZqQBS5p.webp"
+          },
+          {
+            "id": "DbDPBoGh1tF",
+            "title": "Reels Estate Academy: Persona Statement",
+            "text": "Your persona statement on social media",
+            "kind": "f",
+            "image": "/assets/ig/DbDPBoGh1tF.webp"
+          },
+          {
+            "id": "DautzgVBe1V",
+            "title": "Empowering Training: Legalitas Properti",
+            "text": "Property legality and documents",
+            "kind": "f",
+            "image": "/assets/ig/DautzgVBe1V.webp"
+          },
+          {
+            "id": "DaC3jAShfaQ",
+            "title": "Training Digital Marketing",
+            "text": "Social media and shooting content for agents",
+            "kind": "v",
+            "image": "/assets/ig/DaC3jAShfaQ.webp"
+          },
+          {
+            "id": "DZ948JWBkTd",
+            "title": "Reels Estate Academy: CapCut Basic",
+            "text": "CapCut basics for short video",
+            "kind": "v",
+            "image": "/assets/ig/DZ948JWBkTd.webp"
+          },
+          {
+            "id": "DZsAxD2B-va",
+            "title": "Reels Estate Academy: Carousel Instagram",
+            "text": "Creating Instagram carousels",
+            "kind": "v",
+            "image": "/assets/ig/DZsAxD2B-va.webp"
+          }
+        ]
+      }
+    ],
+    "partners": [
+      {
+        "title": "Developers & Primary Projects",
+        "text": "Connections with property developers and primary projects to expand product knowledge and marketing opportunities.",
+        "logos": [],
+        "placeholder": "Developer partner logos coming soon"
+      },
+      {
+        "title": "Banking & Financial Institutions",
+        "text": "An ecosystem of banking relationships that supports conversations around real estate financing.",
+        "logos": [
+          {
+            "src": "/assets/partner/bank-jasa-jakarta.png",
+            "alt": "Bank Jasa Jakarta",
+            "href": "https://www.bjj.co.id/produk/produk-pinjaman/kredit-pemilikan-rumah--kpr-/2"
+          },
+          {
+            "src": "/assets/partner/bni.png",
+            "alt": "BNI",
+            "href": "https://www.bni.co.id/id-id/individu/pinjaman/bni-griya"
+          },
+          {
+            "src": "/assets/partner/maybank.png",
+            "alt": "Maybank",
+            "href": "https://www.maybank.co.id/loans/Mortgage"
+          },
+          {
+            "src": "/assets/partner/uob.png",
+            "alt": "UOB",
+            "href": "https://www.uob.co.id/personal/home-loan/index.html"
+          },
+          {
+            "src": "/assets/partner/commonwealth-bank.png",
+            "alt": "COMMONWEALTH BANK",
+            "href": "https://www.commbank.co.id/id/individu/kredit-pemilikan-rumah/kpr"
+          },
+          {
+            "src": "/assets/partner/cimb-niaga.png",
+            "alt": "CIMB NIAGA",
+            "href": ""
+          },
+          {
+            "src": "/assets/partner/bank-ganesha.png",
+            "alt": "BANK GANESHA",
+            "href": "https://www.bankganesha.co.id/index.php/individual/index/1/13/9"
+          },
+          {
+            "src": "/assets/partner/bank-permata.png",
+            "alt": "BANK PERMATA",
+            "href": "https://www.permatabank.com/en/kpr-retail/permatame-kpr"
+          },
+          {
+            "src": "/assets/partner/panin-bank.png",
+            "alt": "PANIN BANK",
+            "href": ""
+          },
+          {
+            "src": "/assets/partner/ocbc-nisp.png",
+            "alt": "OCBC NISP",
+            "href": ""
+          },
+          {
+            "src": "/assets/partner/mnc-bank.png",
+            "alt": "MNC BANK",
+            "href": "https://mncbank.co.id/post/kredit-kepemilikan-properti--kpp-mnc-"
+          },
+          {
+            "src": "/assets/partner/bank-mandiri.png",
+            "alt": "BANK MANDIRI",
+            "href": "https://www.bankmandiri.co.id/kpr"
+          },
+          {
+            "src": "/assets/partner/keb-hana-bank.png",
+            "alt": "KEB HANA BANK",
+            "href": ""
+          },
+          {
+            "src": "/assets/partner/bank-danamon.png",
+            "alt": "BANK DANAMON",
+            "href": "https://www.danamon.co.id/id/Personal/Pinjaman/KPR"
+          },
+          {
+            "src": "/assets/partner/kb-bukopin.png",
+            "alt": "KB BUKOPIN",
+            "href": "https://www.kbbukopin.com/loan/1178"
+          },
+          {
+            "src": "/assets/partner/bank-btn.png",
+            "alt": "BANK BTN",
+            "href": "https://www.btn.co.id/id/Conventional/Product-Links/Produk-BTN/Kredit-Konsumer/Pinjaman-Bangunan/KPR-BTN-Platinum"
+          },
+          {
+            "src": "/assets/partner/bank-bca.png",
+            "alt": "Bank BCA",
+            "href": "https://www.bca.co.id/id/Individu/produk/pinjaman/KPR"
+          }
+        ],
+        "placeholder": ""
+      },
+      {
+        "title": "Property Portal Partners",
+        "text": "Digital channels that help increase visibility and support property listing distribution.",
+        "logos": [
+          {
+            "src": "/assets/partner/lamudi.png",
+            "alt": "Lamudi",
+            "href": "https://lamudi.co.id"
+          },
+          {
+            "src": "/assets/partner/rumah123-com.png",
+            "alt": "rumah123.com",
+            "href": "https://rumah123.com"
+          }
+        ],
+        "placeholder": ""
+      }
+    ],
+    "formHtml": "<form class=\"form\" data-mail='{\"s\":\"REMAX Franchise Inquiry — \",\"n\":\"Name\",\"e\":\"Email\",\"p\":\"Phone / WhatsApp\",\"c\":\"Preferred city\",\"b\":\"Business background\",\"m\":\"Message\"}' id=\"interest-form\">\n<h3>Become a Franchise Partner</h3>\n<label>Full Name *<input autocomplete=\"name\" name=\"name\" placeholder=\"Your full name\" required=\"\"/></label>\n<label>Email Address *<input autocomplete=\"email\" name=\"email\" placeholder=\"you@example.com\" required=\"\" type=\"email\"/></label>\n<label>Phone / WhatsApp *<input autocomplete=\"tel\" name=\"phone\" placeholder=\"+62 ...\" required=\"\" type=\"tel\"/></label>\n<label>Preferred City *<input name=\"city\" placeholder=\"Where would you like to open your office?\" required=\"\"/></label>\n<label>Business Background<select name=\"background\"><option value=\"-\">Select an option</option><option>Real estate professional</option><option>Business owner / entrepreneur</option><option>Investor</option><option>Other background</option></select></label>\n<label>Message<textarea name=\"message\" placeholder=\"Tell us a little about your plans (optional)\" rows=\"3\"></textarea></label>\n<button class=\"btn\" type=\"submit\">Prepare My Franchise Inquiry</button><p class=\"fine\">This form opens an email draft in your mail app.</p>\n</form>",
+    "contactHtml": "<address><b>REMAX Indonesia</b><br/>Equity Tower, Jl. Jenderal Sudirman Kav. 52-53 (SCBD), Jakarta 12190, Indonesia</address><p class=\"biz\"><b>Business Opportunity Contact</b><br/><a href=\"mailto:sherly.leona@remax.co.id\">sherly.leona@remax.co.id</a></p>",
+    "footer": "A global network. A shared commitment to professionalism, connection, and growth."
+  }
+}

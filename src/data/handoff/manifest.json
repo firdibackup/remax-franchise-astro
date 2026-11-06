@@ -1,0 +1,688 @@
+{
+ "photos": {
+  "about": [
+   {
+    "src": "/assets/photo/about/01-r4-2026-dua-delegasi-dinding-one-global-network.webp",
+    "width": 1200,
+    "height": 1600
+   },
+   {
+    "src": "/assets/photo/about/02-aspac-bangkok-2023-dua-delegasi-berbincang.webp",
+    "width": 1600,
+    "height": 1066
+   },
+   {
+    "src": "/assets/photo/about/03-r4-las-vegas-2025-papan-welcome-to-las-vegas.webp",
+    "width": 1200,
+    "height": 1600
+   },
+   {
+    "src": "/assets/photo/about/04-mid-year-2026-empat-peserta-di-depan-balon-remax.webp",
+    "width": 1600,
+    "height": 898
+   },
+   {
+    "src": "/assets/photo/about/05-convention-2026-foto-bersama-seluruh-jaringan-panggung-connect-to-win.webp",
+    "width": 1600,
+    "height": 1066
+   },
+   {
+    "src": "/assets/photo/about/06-r4-2026-panggung-region-of-the-year.webp",
+    "width": 1200,
+    "height": 1600
+   }
+  ],
+  "advantages": [
+   {
+    "src": "/assets/photo/advantages/01-convention-2026-ballroom-penuh-meja-peserta.webp",
+    "width": 1600,
+    "height": 1066
+   },
+   {
+    "src": "/assets/photo/advantages/02-signing-netta-2026-jabat-tangan-layar-signing-ceremony.webp",
+    "width": 1600,
+    "height": 898
+   },
+   {
+    "src": "/assets/photo/advantages/03-training-akselerasi-batch-3-2026-foto-bersama-meja-panjang-ruang-kelas.webp",
+    "width": 1600,
+    "height": 1066
+   },
+   {
+    "src": "/assets/photo/advantages/04-team-meeting.webp",
+    "width": 1536,
+    "height": 1024,
+    "ai": true
+   },
+   {
+    "src": "/assets/photo/advantages/05-r4-2026-booth-one-global-network-logo-remax.webp",
+    "width": 1200,
+    "height": 1600
+   },
+   {
+    "src": "/assets/photo/advantages/06-convention-2026-tamu-gaun-merah-bertepuk-tangan.webp",
+    "width": 1600,
+    "height": 1066
+   }
+  ],
+  "academy": [
+   {
+    "src": "/assets/photo/academy/01-coaching-max-up-2023-pembicara-berdiri-menjelaskan.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/02-coaching-max-up-2023-pembicara-di-layar-peserta-kursi-emas.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/03-training-akselerasi-2026-2.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/04-coaching-max-up-2023-pembicara-mic-di-tengah-peserta.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/05-coaching-max-up-2023-pembicara-tengah-kelas-layar.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/06-training-akselerasi-2026-3.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/07-home-showcase-training-savyavasa-2025-peserta-di-sofa-ruang-tamu.webp",
+    "width": 693,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/08-home-showcase-training-savyavasa-2025-peserta-duduk-di-ruang-tam.webp",
+    "width": 390,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/09-training-akselerasi-2026-9.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/10-reels-estate-academy-layar-congratulations-kelulusan-2026.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/11-reels-estate-academy-panggung-logo-reels-estate-academy-2026.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/12-training-akselerasi-2026-13.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/13-sertifikasi-broker-lsp-2026-asesor-dan-peserta-di-meja-ujian.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/14-sertifikasi-broker-lsp-2026-peserta-mengisi-lembar-ujian.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/15-training-akselerasi-2026-15.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/16-sertifikasi-broker-lsp-2026-peserta-menjawab-di-meja.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/17-sertifikasi-broker-lsp-2026-wawancara-asesor-di-meja.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/18-training-akselerasi-2026-18.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/19-sesi-training-dokumentasi-2025-foto-bersama-peserta-showroom.webp",
+    "width": 390,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/20-sesi-training-dokumentasi-2025-pembicara-dan-layar-di-ruang-kela.webp",
+    "width": 390,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/21-training-akselerasi-2026-19.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/22-sesi-training-dokumentasi-2025-pembicara-meja-panjang-hitam.webp",
+    "width": 693,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/23-sesi-training-dokumentasi-2025-peserta-di-resto-loft-laptop.webp",
+    "width": 693,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/24-sertifikasi-broker-lsp-2026-24.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/25-training-akselerasi-batch-1-2026-penyerahan-sertifikat-layar-acc.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/26-training-akselerasi-batch-1-2026-penyerahan-sertifikat-peserta-k.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/27-sertifikasi-broker-lsp-2026-25.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/28-training-akselerasi-batch-1-2026-ruang-kelas-peserta-memegang-se.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/29-training-akselerasi-batch-3-2026-foto-bersama-meja-panjang-ruang.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/30-sertifikasi-broker-lsp-2026-26.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/31-training-akselerasi-batch-3-2026-foto-bersama-peserta-sertifikat.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/32-training-akselerasi-batch-3-2026-penyerahan-sertifikat-layar-acc.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/33-sertifikasi-broker-lsp-2026-27.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/34-training-akselerasi-batch-3-2026-penyerahan-sertifikat-peserta-p.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/35-training-fire-up-batch-218-2026-foto-bersama-layar-welcome-new-a.webp",
+    "width": 926,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/36-sertifikasi-broker-lsp-2026-28.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/37-training-fire-up-batch-218-2026-penyerahan-sertifikat-peserta-ke.webp",
+    "width": 926,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/38-training-fire-up-batch-218-2026-penyerahan-sertifikat-peserta-pe.webp",
+    "width": 926,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/39-sertifikasi-broker-lsp-2026-35.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/40-training-fire-up-batch-218-2026-penyerahan-sertifikat-welcome-ne.webp",
+    "width": 926,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/41-training-lead-batch-1-2026-pembicara-berdiri-di-meja-rapat.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/42-sertifikasi-broker-lsp-2026-37.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/43-training-lead-batch-1-2026-peserta-menghadap-kamera-meja-rapat.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/44-training-lead-batch-1-2026-peserta-tersenyum-meja-rapat-laptop.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/45-sertifikasi-broker-lsp-2026-39.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/46-training-lead-batch-1-2026-sesi-kelas-meja-rapat-proyektor.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/47-sertifikasi-broker-lsp-2026-40.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/48-sertifikasi-broker-lsp-2026-41.webp",
+    "width": 780,
+    "height": 520
+   },
+   {
+    "src": "/assets/photo/academy/49-sertifikasi-broker-lsp-2026-45.webp",
+    "width": 780,
+    "height": 520
+   }
+  ],
+  "network": [
+   {
+    "src": "/assets/photo/network/01-tim-grow-2026-tim-formal-di-meja-marmer-lobby.webp",
+    "width": 1600,
+    "height": 898
+   },
+   {
+    "src": "/assets/photo/network/02-tim-fast-2026-gestur-tangan-di-dada-ruang-rapat.webp",
+    "width": 1600,
+    "height": 1066
+   },
+   {
+    "src": "/assets/photo/network/03-opening-grow-2024-tim-di-depan-pintu-kantor.webp",
+    "width": 1600,
+    "height": 1066
+   },
+   {
+    "src": "/assets/photo/network/04-tim-blessing-2026-foto-formal-lobby-kemeja-putih.webp",
+    "width": 1600,
+    "height": 898
+   },
+   {
+    "src": "/assets/photo/network/05-tim-grow-2026-tim-duduk-di-taman.webp",
+    "width": 1600,
+    "height": 898
+   },
+   {
+    "src": "/assets/photo/network/06-opening-grow-2024-interior-kantor-tangga-meja-rapat.webp",
+    "width": 1600,
+    "height": 1066
+   },
+   {
+    "src": "/assets/photo/network/07-tim-turbo-2026-tujuh-orang-formal-jas-hitam.webp",
+    "width": 1600,
+    "height": 898
+   },
+   {
+    "src": "/assets/photo/network/08-opening-valle-2024-empat-orang-tumpeng-di-kantor.webp",
+    "width": 1200,
+    "height": 1600
+   },
+   {
+    "src": "/assets/photo/network/09-tim-grow-2026-tim-dua-baris-di-teras.webp",
+    "width": 1600,
+    "height": 898
+   },
+   {
+    "src": "/assets/photo/network/10-tim-blessing-2026-tim-merah-berjalan-tepi-kolam.webp",
+    "width": 1600,
+    "height": 898
+   },
+   {
+    "src": "/assets/photo/network/11-tim-fast-2026-rapat-meja-merah-ruang-putih.webp",
+    "width": 1600,
+    "height": 1066
+   },
+   {
+    "src": "/assets/photo/network/12-tim-grow-2026-tim-perempuan-formal-di-teras.webp",
+    "width": 1600,
+    "height": 898
+   }
+  ],
+  "awards": [
+   {
+    "src": "/assets/photo/awards/01-convention-2026-tujuh-pemenang-piala-dan-piagam.webp",
+    "width": 1600,
+    "height": 1066
+   },
+   {
+    "src": "/assets/photo/awards/02-mid-year-2026-penyerahan-piagam-close-up.webp",
+    "width": 1600,
+    "height": 1166
+   },
+   {
+    "src": "/assets/photo/awards/03-bo-meeting-agustus-2026-peserta-mengangkat-ponsel-rollup-remax.webp",
+    "width": 1600,
+    "height": 900
+   },
+   {
+    "src": "/assets/photo/awards/04-kick-off-2025-foto-bersama-peserta-ruang-loft.webp",
+    "width": 1600,
+    "height": 900
+   }
+  ],
+  "partners": [
+   {
+    "src": "/assets/photo/partners/01-lippo-land-appreciation-2026-sebelas-penerima-trofi-global-property-fr.webp",
+    "width": 1600,
+    "height": 1066
+   },
+   {
+    "src": "/assets/photo/partners/02-lamudi-real-estate-awards-2026-foto-bersama-panggung-karpet-merah.webp",
+    "width": 1600,
+    "height": 1066
+   }
+  ],
+  "community": [
+   {
+    "src": "/assets/photo/community/01-global-remax-week-2025-foto-tim-relawan-dan-nampan-makanan.webp",
+    "width": 1600,
+    "height": 1066
+   },
+   {
+    "src": "/assets/photo/community/02-global-remax-week-2025-dua-relawan-tertawa-di-dapur.webp",
+    "width": 1600,
+    "height": 1066
+   },
+   {
+    "src": "/assets/photo/community/03-global-remax-week-2025-relawan-memuat-kotak-ke-mobil.webp",
+    "width": 1600,
+    "height": 1066
+   },
+   {
+    "src": "/assets/photo/community/04-global-remax-week-2025-relawan-merakit-burger-di-dapur.webp",
+    "width": 1600,
+    "height": 1066
+   },
+   {
+    "src": "/assets/photo/community/05-global-remax-week-2025-relawan-mengemas-kotak-kraft.webp",
+    "width": 1600,
+    "height": 1066
+   },
+   {
+    "src": "/assets/photo/community/06-global-remax-week-2025-relawan-di-dinding-wonder-food.webp",
+    "width": 1600,
+    "height": 1066
+   }
+  ],
+  "journey": [
+   {
+    "src": "/assets/photo/journey/01-signing-fast-2026-dua-orang-menandatangani-dokumen.webp",
+    "width": 1600,
+    "height": 1066
+   },
+   {
+    "src": "/assets/photo/journey/02-signing-fast-2026-jabat-tangan-dokumen.webp",
+    "width": 1600,
+    "height": 1066
+   },
+   {
+    "src": "/assets/photo/journey/03-signing-netta-2026-tanda-tangan-di-layar-signing-ceremony.webp",
+    "width": 1600,
+    "height": 898
+   },
+   {
+    "src": "/assets/photo/journey/04-opening-grow-2024-gunting-pita-di-pintu-kayu.webp",
+    "width": 1600,
+    "height": 1066
+   }
+  ]
+ },
+ "gate": [
+  {
+   "src": "/assets/gate/agent-woman-cut.webp",
+   "kind": "agen-ai",
+   "cutout": true,
+   "width": 816,
+   "height": 781
+  },
+  {
+   "src": "/assets/gate/prop-house.webp",
+   "kind": "properti-ai",
+   "cutout": true,
+   "width": 1000,
+   "height": 903
+  },
+  {
+   "src": "/assets/gate/agent-man-cut.webp",
+   "kind": "agen-ai",
+   "cutout": true,
+   "width": 1000,
+   "height": 864
+  },
+  {
+   "src": "/assets/gate/prop-tower.webp",
+   "kind": "properti-ai",
+   "cutout": true,
+   "width": 364,
+   "height": 1000
+  },
+  {
+   "src": "/assets/gate/prop-ruko.webp",
+   "kind": "properti-ai",
+   "cutout": true,
+   "width": 895,
+   "height": 1000
+  },
+  {
+   "src": "/assets/gate/prop-villa.webp",
+   "kind": "properti-ai",
+   "cutout": true,
+   "width": 1000,
+   "height": 458
+  }
+ ],
+ "partners": [
+  {
+   "name": "Bank Jasa Jakarta",
+   "type": "bank",
+   "src": "/assets/partner/bank-jasa-jakarta.png",
+   "url": "https://www.bjj.co.id/produk/produk-pinjaman/kredit-pemilikan-rumah--kpr-/2"
+  },
+  {
+   "name": "BNI",
+   "type": "bank",
+   "src": "/assets/partner/bni.png",
+   "url": "https://www.bni.co.id/id-id/individu/pinjaman/bni-griya"
+  },
+  {
+   "name": "Maybank",
+   "type": "bank",
+   "src": "/assets/partner/maybank.png",
+   "url": "https://www.maybank.co.id/loans/Mortgage"
+  },
+  {
+   "name": "Lamudi",
+   "type": "portal",
+   "src": "/assets/partner/lamudi.png",
+   "url": "https://lamudi.co.id"
+  },
+  {
+   "name": "rumah123.com",
+   "type": "portal",
+   "src": "/assets/partner/rumah123-com.png",
+   "url": "https://rumah123.com"
+  },
+  {
+   "name": "UOB",
+   "type": "bank",
+   "src": "/assets/partner/uob.png",
+   "url": "https://www.uob.co.id/personal/home-loan/index.html"
+  },
+  {
+   "name": "COMMONWEALTH BANK",
+   "type": "bank",
+   "src": "/assets/partner/commonwealth-bank.png",
+   "url": "https://www.commbank.co.id/id/individu/kredit-pemilikan-rumah/kpr"
+  },
+  {
+   "name": "CIMB NIAGA",
+   "type": "bank",
+   "src": "/assets/partner/cimb-niaga.png",
+   "url": null
+  },
+  {
+   "name": "BANK GANESHA",
+   "type": "bank",
+   "src": "/assets/partner/bank-ganesha.png",
+   "url": "https://www.bankganesha.co.id/index.php/individual/index/1/13/9"
+  },
+  {
+   "name": "BANK PERMATA",
+   "type": "bank",
+   "src": "/assets/partner/bank-permata.png",
+   "url": "https://www.permatabank.com/en/kpr-retail/permatame-kpr"
+  },
+  {
+   "name": "PANIN BANK",
+   "type": "bank",
+   "src": "/assets/partner/panin-bank.png",
+   "url": null
+  },
+  {
+   "name": "OCBC NISP",
+   "type": "bank",
+   "src": "/assets/partner/ocbc-nisp.png",
+   "url": null
+  },
+  {
+   "name": "MNC BANK",
+   "type": "bank",
+   "src": "/assets/partner/mnc-bank.png",
+   "url": "https://mncbank.co.id/post/kredit-kepemilikan-properti--kpp-mnc-"
+  },
+  {
+   "name": "BANK MANDIRI",
+   "type": "bank",
+   "src": "/assets/partner/bank-mandiri.png",
+   "url": "https://www.bankmandiri.co.id/kpr"
+  },
+  {
+   "name": "KEB HANA BANK",
+   "type": "bank",
+   "src": "/assets/partner/keb-hana-bank.png",
+   "url": null
+  },
+  {
+   "name": "BANK DANAMON",
+   "type": "bank",
+   "src": "/assets/partner/bank-danamon.png",
+   "url": "https://www.danamon.co.id/id/Personal/Pinjaman/KPR"
+  },
+  {
+   "name": "KB BUKOPIN",
+   "type": "bank",
+   "src": "/assets/partner/kb-bukopin.png",
+   "url": "https://www.kbbukopin.com/loan/1178"
+  },
+  {
+   "name": "BANK BTN",
+   "type": "bank",
+   "src": "/assets/partner/bank-btn.png",
+   "url": "https://www.btn.co.id/id/Conventional/Product-Links/Produk-BTN/Kredit-Konsumer/Pinjaman-Bangunan/KPR-BTN-Platinum"
+  },
+  {
+   "name": "Bank BCA",
+   "type": "bank",
+   "src": "/assets/partner/bank-bca.png",
+   "url": "https://www.bca.co.id/id/Individu/produk/pinjaman/KPR"
+  }
+ ],
+ "pins": [
+  {
+   "name": "Bangkok",
+   "lat": 13.75,
+   "lng": 100.5
+  },
+  {
+   "name": "Kuala Lumpur",
+   "lat": 3.14,
+   "lng": 101.69
+  },
+  {
+   "name": "Manila",
+   "lat": 14.6,
+   "lng": 120.98
+  },
+  {
+   "name": "Jakarta",
+   "lat": -6.21,
+   "lng": 106.85
+  },
+  {
+   "name": "Denpasar",
+   "lat": -8.65,
+   "lng": 115.22
+  },
+  {
+   "name": "Darwin",
+   "lat": -12.46,
+   "lng": 130.84
+  },
+  {
+   "name": "Denver (kantor pusat REMAX, LLC)",
+   "lat": 39.74,
+   "lng": -104.99
+  },
+  {
+   "name": "Toronto",
+   "lat": 43.65,
+   "lng": -79.38
+  },
+  {
+   "name": "Madrid",
+   "lat": 40.42,
+   "lng": -3.7
+  },
+  {
+   "name": "Istanbul",
+   "lat": 41.01,
+   "lng": 28.98
+  },
+  {
+   "name": "Johannesburg",
+   "lat": -26.2,
+   "lng": 28.05
+  },
+  {
+   "name": "Sao Paulo",
+   "lat": -23.55,
+   "lng": -46.63
+  }
+ ]
+}

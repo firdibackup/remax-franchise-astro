@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.astro/
+*.log
+preview/
+preview.bundle.js
+.impeccable/review/
+.env
+.env.*
+!.env.example

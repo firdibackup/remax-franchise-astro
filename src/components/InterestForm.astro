@@ -1,0 +1,15 @@
+---
+import { L } from '../data/handoff/content.mjs';
+interface Props {lang:'id'|'en'}
+const l=L[Astro.props.lang];
+---
+<form id="interest-form" class="form">
+  <h3>{l.fH}</h3>
+  <label>{l.fName} *<input name="name" autocomplete="name" required placeholder={l.fNameP}/></label>
+  <label>{l.fEmail} *<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"/></label>
+  <label>{l.fPhone} *<input name="phone" type="tel" autocomplete="tel" required placeholder="+62 ..."/></label>
+  <label>{l.fCity} *<input name="city" autocomplete="address-level2" required placeholder={l.fCityP}/></label>
+  <label>{l.fBg}<select name="background">{l.fBgO.map((label:string,i:number)=><option value={i?label:''}>{label}</option>)}</select></label>
+  <label>{l.fMsg}<textarea name="message" rows="4" placeholder={l.fMsgP}></textarea></label>
+  <button class="btn" type="submit">{l.fBtn}</button><p class="fine">{l.fNote}</p>
+</form>

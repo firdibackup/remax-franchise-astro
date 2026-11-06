@@ -1,0 +1,55 @@
+{
+  "about": [
+    "/assets/about-0.webp",
+    "/assets/about-1.webp",
+    "/assets/about-2.webp",
+    "/assets/about-3.webp",
+    "/assets/about-4.webp",
+    "/assets/about-5.webp"
+  ],
+  "advantages": [
+    "/assets/advantages-0.webp",
+    "/assets/advantages-1.webp",
+    "/assets/advantages-2.webp",
+    "/assets/advantages-3.webp",
+    "/assets/advantages-4.webp",
+    "/assets/advantages-5.webp"
+  ],
+  "network": [
+    "/assets/network-0.webp",
+    "/assets/network-1.webp",
+    "/assets/network-2.webp",
+    "/assets/network-3.webp",
+    "/assets/network-4.webp",
+    "/assets/network-5.webp",
+    "/assets/network-6.webp",
+    "/assets/network-7.webp",
+    "/assets/network-8.webp",
+    "/assets/network-9.webp",
+    "/assets/network-10.webp",
+    "/assets/network-11.webp"
+  ],
+  "awards": [
+    "/assets/awards-0.webp",
+    "/assets/awards-1.webp",
+    "/assets/awards-2.webp",
+    "/assets/awards-3.webp"
+  ],
+  "community": [
+    "/assets/community-0.webp",
+    "/assets/community-1.webp",
+    "/assets/community-2.webp",
+    "/assets/community-3.webp",
+    "/assets/community-4.webp",
+    "/assets/community-5.webp"
+  ],
+  "steps": [
+    "/assets/steps-0.webp",
+    "/assets/steps-1.webp",
+    "/assets/steps-2.webp",
+    "/assets/steps-3.webp"
+  ],
+  "academy": "/assets/academy-curve.webp",
+  "gateLeft": "/assets/gate-re.webp",
+  "gateRight": "/assets/gate-max.webp"
+}

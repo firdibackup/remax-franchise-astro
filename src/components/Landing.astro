@@ -1,0 +1,85 @@
+---
+import { contentFor, images } from '../data/content';
+import { L } from '../data/handoff/content.mjs';
+import manifest from '../data/handoff/manifest.json';
+import InterestForm from './InterestForm.astro';
+import PhotoRail from './PhotoRail.astro';
+import '@fontsource-variable/montserrat';
+import '../styles/site.css';
+interface Props {lang:'id'|'en'}
+const {lang}=Astro.props;
+const c=contentFor(lang), s=c.sections, l=L[lang];
+const en=lang==='en';
+const t=(id:string,enText:string)=>en?enText:id;
+const pins=manifest.pins.map(p=>[p.lat,p.lng]);
+const words=s.academy.heading.split(/(?<=\.)\s+/);
+---
+<!doctype html>
+<html lang={lang}>
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{c.title}</title><meta name="description" content={c.description} /><meta name="theme-color" content="#faf9f5" />
+  <link rel="icon" href="/assets/logo/balloon.png" /><link rel="alternate" hreflang="id" href="/" /><link rel="alternate" hreflang="en" href="/en/" />
+  <meta property="og:title" content={c.title} /><meta property="og:description" content={c.description} /><meta property="og:type" content="website" />
+</head>
+<body>
+<!-- THESIS: Global reach meets local entrepreneurial ambition. OWN-WORLD: approved FigCraft, Montserrat, cream #faf9f5, navy hero, square blue actions, image-led compositions. STORY: discover the brand, understand the support, prepare an enquiry. FIRST VIEWPORT: centered headline and actions above an oversized rotating earth with logo-only markers. FORM: user-approved FigCraft v2, no new concept selection. FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance. -->
+<a class="skip" href="#main">{t('Lewati ke konten','Skip to content')}</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="lockup" href="#home" aria-label="REMAX Indonesia"><img src="/assets/logo/balloon.png" alt="" width="32" height="36" /><img src="/assets/logo/wordmark-black.png" alt="REMAX" width="98" height="22" /></a>
+  <button class="burger" aria-expanded="false" aria-controls="menu" aria-label={t('Buka menu','Open menu')}><span></span><span></span></button>
+  <nav id="menu" class="nav-links" aria-label={t('Navigasi utama','Main navigation')}>
+    {c.nav.slice(0,-1).map(a=><a href={a.href}>{a.text}</a>)}
+    <div class="lang"><a href="/" data-lang aria-current={!en?'page':undefined} lang="id" aria-label="Bahasa Indonesia">ID</a><span>/</span><a href="/en/" data-lang aria-current={en?'page':undefined} lang="en" aria-label="English">EN</a></div>
+    <a class="btn small" href="#contact">{c.nav.at(-1)?.text}</a>
+  </nav>
+</div></header>
+<main id="main">
+  <section id="home" class="hero">
+    <div class="hero-copy wrap"><h1>{s.home.heading}</h1><p>{s.home.paragraphs[0]}</p><div class="actions">{c.heroActions.map((a,i)=><a href={a.href} class:list={['btn',{'outline':i===1}]}>{a.text}</a>)}</div></div>
+    <div class="globe" role="img" data-globe aria-label={t('Ilustrasi jaringan global REMAX','Illustration of the REMAX global network')}>
+      <img class="globe-fallback" src="/assets/globe/globe-static.webp" alt="" width="1600" height="1067" fetchpriority="high" />
+      <div class="globe-render" aria-hidden="true"></div>
+      <div class="globe-pins">{pins.map(([lat,lon],i)=><span class="globe-pin" data-lat={lat} data-lon={lon} style={`--pin-x:${[29,26,56,36,46,62][i]}%;--pin-y:${[35,53,37,74,77,85][i]}%`}><img src="/assets/logo/balloon.png" alt="" width="35" height="40" /></span>)}</div>
+    </div>
+  </section>
+  <div class="wrap stats-wrap"><dl class="stats">{c.stats.map(x=><div><dt>{x.label}</dt><dd>{x.value}</dd></div>)}</dl><p class="fine">{c.statsNote}</p></div>
+
+  <section id="about" class="section wrap split">
+    <div><p class="eyebrow">{s.about.label.replace(/^01\s*/,'')}</p><h2>{s.about.heading}</h2>{s.about.paragraphs.map(p=><p>{p}</p>)}<ul class="lines">{s.about.lines.map(x=><li>{x}</li>)}</ul></div>
+    <div class="mosaic" role="group" aria-label={t('Delegasi REMAX Indonesia di acara jaringan global','REMAX Indonesia delegates at global network events')}>{images.about.map((src,i)=><img class={`mosaic-${i}`} src={src} alt="" loading="lazy" />)}<p class="mosaic-caption">{l.whoC}</p></div>
+  </section>
+
+  <section id="advantages" class="section wrap"><div class="intro"><p class="eyebrow">{s.advantages.label}</p><h2>{s.advantages.heading}</h2><p>{s.advantages.paragraphs[0]}</p></div><PhotoRail items={c.advantages} images={images.advantages} aiIndex={3} label={t('Suasana event, penandatanganan, dan training REMAX','REMAX events, signings, and training sessions')} /></section>
+
+  <section id="academy" class="journey" data-journey><div class="journey-intro wrap"><p class="eyebrow">{s.academy.label}</p><p>{s.academy.paragraphs[0]}</p></div><div class="journey-track" data-journey-track><div class="journey-stage"><h2 class="journey-words">{words.map((w,i)=><span class={i===0?'active':''}>{w} </span>)}</h2><div class="journey-canvas" aria-hidden="true"></div><div class="journey-photos" role="img" aria-label={t('Peserta training REMAX di ruang kelas','REMAX training participants in class')}>{manifest.photos.academy.map(p=><img src={p.src} alt="" width={p.width} height={p.height} loading="lazy"/>)}</div><div class="journey-dock">{[2,1,0].map((a,i)=>{const x=c.audiences[a];return <button type="button" class={i===0?'active':''} data-act-target={i} aria-pressed={i===0?'true':'false'}><span class="journey-bar"></span><span class="eyebrow">{x.label}</span><strong>{x.title}</strong><small>{x.text}</small></button>;})}</div></div></div></section>
+
+  <section id="training" class="section wrap"><div class="training-head"><div><p class="eyebrow">{s.training.label}</p><h2 class="medium">{s.training.heading}</h2><p>{s.training.paragraphs[0]}</p></div><div class="filters" role="group" aria-label={t('Filter format training','Training format filter')}>{[['all',t('Semua','All')],['v','Video'],['f',t('Foto','Photo')]].map(([kind,label],i)=><button data-filter={kind} aria-pressed={i===0}>{label}</button>)}</div></div>
+    {c.training.map(group=><section class="training-group" aria-label={group.title}><header><h3>{group.title}</h3><p><span data-count>{group.posts.length}</span> {t('sesi','sessions')}</p></header><div><ul class="posts">{group.posts.map((p,i)=><li data-kind={p.kind}><a href={`https://www.instagram.com/p/${p.id}/`} target="_blank" rel="noopener noreferrer"><span class="thumb"><img src={p.image} alt="" loading="lazy" width="204" height="255" /><span class="tag">{p.kind==='v'?'Video':t('Foto','Photo')}</span><span class="open">{t('Buka di Instagram','Open on Instagram')} ↗</span>{p.kind==='v'&&<svg class="play" viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#fff"/><path d="m16 12 13 8-13 8Z" fill="#000"/></svg>}</span><strong>{p.title}</strong><small>{p.text}</small></a></li>)}</ul><button class="btn text-btn more" type="button" hidden>{t('Lihat semua sesi','View all sessions')}</button><p class="empty" hidden>{t('Tidak ada sesi dengan format ini.','No sessions in this format.')}</p></div></section>)}
+  </section>
+
+  <section id="network" class="section wrap"><div class="network-collage"><div class="network-title"><p class="eyebrow">{s.network.label.replace(/^04\s*/,'')}</p><h2 class="small-heading">{s.network.heading}</h2></div>{images.network.map((src,i)=><img class={`network-${i}`} src={src} alt={t('Tim dan kegiatan REMAX Indonesia','REMAX Indonesia teams and events')} loading="lazy" />)}</div><p class="network-description">{s.network.paragraphs[0]}</p></section>
+
+  <section id="genius" class="section dark"><div class="wrap split"><div><p class="eyebrow">{s.genius.label.replace(/^05\s*/,'')}</p><h2>{s.genius.heading}</h2><p>{s.genius.paragraphs[0]}</p><ul class="lines two">{s.genius.lines.map(x=><li>{x}</li>)}</ul></div><div class="phones"><img src="/assets/genius/listing.webp" alt="GENIUS My Listing" loading="lazy" width="720" height="1090"/><img src="/assets/genius/board.webp" alt="GENIUS Request Board" loading="lazy" width="720" height="1090"/></div></div></section>
+
+  <section id="recognition" class="section wrap"><div class="intro"><p class="eyebrow">{s.recognition.label.replace(/^06\s*/,'')}</p><h2>{s.recognition.heading}</h2><p>{s.recognition.paragraphs[0]}</p></div><PhotoRail items={[c.awards[1],c.awards[0],...c.awards.slice(2)]} images={images.awards} label={t('Penghargaan dan event','Awards and events')} /></section>
+
+  <section id="partners" class="section wrap"><div class="intro"><p class="eyebrow">{s.partners.label.replace(/^07\s*/,'')}</p><h2>{s.partners.heading}</h2><p>{s.partners.paragraphs[0]}</p></div><div class="partners">{c.partners.map(p=><article><div><h3>{p.title}</h3><p>{p.text}</p></div>{p.logos.length?<ul class="partner-logos">{p.logos.map(l=><li>{l.href?<a href={l.href} target="_blank" rel="noopener noreferrer"><img src={l.src} alt={l.alt} loading="lazy" /></a>:<img src={l.src} alt={l.alt} loading="lazy" />}</li>)}</ul>:<p class="placeholder">{p.placeholder}</p>}</article>)}</div></section>
+
+  <section id="community" class="section wrap split"><div class="mosaic mirror">{images.community.map((src,i)=><img class={`mosaic-${i}`} src={src} alt={t('Kegiatan komunitas REMAX','REMAX community event')} loading="lazy" />)}<p class="mosaic-caption">{t('Komunitas adalah bagian dari cerita kami.','Community is part of our story.')}</p></div><div><p class="eyebrow">{s.community.label.replace(/^08\s*/,'')}</p><h2>{s.community.heading}</h2><p>{s.community.paragraphs[0]}</p><ul class="lines">{l.coL.map(x=><li>{x}</li>)}</ul></div></section>
+
+  <section id="loan" class="section wrap split loan"><img src="/assets/photo/loan.webp" alt={t('Tampilan REMAX Loan','REMAX Loan website')} loading="lazy" width="1400" height="875"/><div><p class="eyebrow">{s.loan.label.replace(/^09\s*/,'')}</p><h2 class="medium">{s.loan.heading}</h2>{s.loan.paragraphs.map(p=><p>{p}</p>)}<a class="btn" href="https://maxloan-mu.vercel.app/maxloan" target="_blank" rel="noopener noreferrer">{t('Jelajahi REMAX Loan','Explore REMAX Loan')}</a></div></section>
+
+  <section id="journey" class="section wrap"><div class="intro"><p class="eyebrow">{s.journey.label}</p><h2>{s.journey.heading}</h2><p>{s.journey.paragraphs[0]}</p></div><ol class="steps">{c.steps.map((step,i)=><li><img src={images.steps[i]} alt="" loading="lazy" width="300" height="192"/><p class="eyebrow">{step.label}</p><h3>{step.title}</h3><p>{step.text}</p></li>)}</ol></section>
+
+  <section id="join" class="gate-section wrap" aria-label={t('Peluang franchise','Franchise opportunity')}><div class="gate-copy"><h2 class="medium">{s.contact.heading}</h2><a class="btn" href="#contact">{c.heroActions[0].text}</a></div><div class="gate" data-gate>
+    <div class="gate-window">{manifest.gate.map((p,i)=><img src={p.src} alt={t('Visual ilustrasi AI','AI-generated illustrative visual')} width={p.width} height={p.height} data-cutout={p.cutout} hidden={i>0}/>)}</div>
+    <img class="gate-re" src={images.gateLeft} alt="RE" width="304" height="197"/><img class="gate-max" src={images.gateRight} alt="MAX" width="576" height="197"/>
+  </div></section>
+
+  <section id="contact" class="section wrap contact"><div><p class="eyebrow">{s.contact.label}</p><h2 class="contact-lead">{s.contact.paragraphs[0]}</h2><address><strong>REMAX Indonesia</strong><br/>{l.hq}<br/><br/><strong>{l.ctBiz}</strong><br/><a href="mailto:sherly.leona@remax.co.id">sherly.leona@remax.co.id</a></address></div><InterestForm lang={lang}/></section>
+</main>
+<footer class="footer"><div class="wrap"><div class="footer-top"><p>{c.footer}</p><nav aria-label="Footer">{c.nav.filter(a=>a.href!=='#contact').map(a=><a href={a.href}>{a.text}</a>)}<a href="https://www.instagram.com/remaxindonesia" target="_blank" rel="noopener noreferrer">Instagram</a></nav></div><img class="footer-mark" src="/assets/logo/wordmark-cream.png" alt="REMAX" width="1320" height="295" loading="lazy"/><div class="legal"><span>©2026 REMAX Indonesia</span><span>Each Office Independently Owned and Operated</span></div></div></footer>
+<script src="../scripts/site.ts"></script>
+</body>
+</html>
