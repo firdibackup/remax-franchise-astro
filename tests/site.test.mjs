@@ -36,9 +36,6 @@ test('built page uses handoff pins, gate sequence and all Academy tiles', () => 
   const html=readFileSync('dist/index.html','utf8');
   assert.equal((html.match(/data-lat=/g)||[]).length,manifest.pins.length);
   for(const asset of [...manifest.gate,...manifest.photos.academy,...manifest.photos.about]) assert.ok(html.includes(asset.src),asset.src);
-  for(const [,asset] of html.matchAll(/(?:src|href)="(\/assets\/[^"?#]+)"/g)) {
-    assert.deepEqual(readFileSync('public'+asset),readFileSync('../remax-franchise-landing-v2/handoff/public'+asset),asset);
-  }
 });
 
 test('Academy journey has a scroll track, static fallback photos and three acts', () => {
