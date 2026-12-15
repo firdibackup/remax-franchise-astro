@@ -1,5 +1,7 @@
 # Handoff integration QA
 
+> Historical record of the first integration. Later revisions changed the globe (36 balloon markers, drag, mobile rotation), the gate (0.5/1.8/0.4 s), the Academy section (three.js journey) and the asset comparison test. For the current state see `HANDOVER.md` and `src/data/handoff/HANDOFF.md`.
+
 Preview: http://127.0.0.1:4322/ and /en/. Run `npm run build` then `npm run preview -- --port 4322` from this directory when the preview server is not running.
 
 All rendered images now match files in the handoff byte-for-byte (automated test). Main bilingual copy is read from the copied `content.mjs`, photo lists/pins/gate sequence from `manifest.json`; `scripts/sync-handoff.mjs` refreshes both and assets. Old generated JSON and images are retained as initial-build history but are not imported by the page.

@@ -9,10 +9,10 @@ Prospective franchise business owners evaluating REMAX Indonesia.
 ## Product Purpose
 Explain franchise support, training, network, technology and onboarding, then prepare a business enquiry.
 ## Capabilities and Constraints
-Indonesian and English routes, retain section on language switch. Latest FigCraft is visual authority. Rotating globe with REMAX logos only; office directory removed. Static globe on mobile and reduced motion. Preview first; no production publishing requested. Form prepares email, not a CRM submission.
+Indonesian and English routes, retain section on language switch. Latest FigCraft is visual authority. Rotating globe with REMAX logos only; office directory removed. Globe rotates on mobile; static for reduced motion. Preview first; no production publishing requested. Form prepares email, not a CRM submission.
 ## Brand Commitments
 Montserrat, square blue actions, cream surfaces, latest official logos. Preserve real copy and approved assets. AI people are illustrations, not testimonials.
 ## Evidence on Hand
-Sibling folders remax-franchise-landing (bilingual source) and remax-franchise-landing-v2 (approved FigCraft and generated assets).
+The original design folders are not in this repository; see HANDOVER.md for where each resource lives.
 ## Open Decisions
 Final domain, lead destination, developer logos, replacement GENIUS imagery, verified global pin locations.
